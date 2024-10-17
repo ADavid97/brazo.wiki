@@ -1,0 +1,1 @@
+Brazo robótico de 6GDL desarrollado por alumnos del CECyT 16 "HIDALGO"
